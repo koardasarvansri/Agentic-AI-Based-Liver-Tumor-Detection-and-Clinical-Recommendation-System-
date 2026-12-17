@@ -1,0 +1,18 @@
+gradio
+torch
+torchvision
+matplotlib
+numpy
+Pillow
+flask
+ollama
+python-dotenv
+reportlab
+
+scipy
+scikit-image
+opencv-python
+pydicom
+nibabel
+monai
+# optional: nnunetv2 (nnU-Net), pylibjpeg pylibjpeg-libjpeg (compressed DICOM)

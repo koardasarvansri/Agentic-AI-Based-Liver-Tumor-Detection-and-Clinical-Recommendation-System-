@@ -1,0 +1,14 @@
+# Ignore large files and unnecessary data
+*.pth
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+extensions/data/*.db
+static/uploads/*
+static/overlays/*
+static/reports/*
+!static/uploads/.gitkeep
+
+studio_data/
+weights/*.pth
